@@ -44,7 +44,7 @@ I work with **Java, Spring Boot, Node.js, SQL and Docker**, build **React** fron
 
 <table>
   <tr>
-    <td width="160"><b>Jun AAAA - Dec AAAA</b></td>
+    <td width="160"><b>Jun 2025 - Dec 2025</b></td>
     <td>
       <b>Java Developer (Volunteer) | Girassol</b><br/>
       Refactored an entire legacy system with performance issues, using Java 8, Spring and MySQL.<br/>
